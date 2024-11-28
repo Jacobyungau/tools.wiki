@@ -67,33 +67,4 @@ foreach ($Config in $DiskConfigs) {
     }
 }
 
-################################
-
-How It Works:
-Uniform Encryption:
-
-Encryption settings (platform-managed or customer-managed) are applied to OS Disk and data disks.
-Dynamic Disk Management:
-
-Automatically configures and attaches all disks from $DiskConfigs.
-Key Options:
-
-Customer-Managed Key: Specify KeyVaultId and KeyUrl.
-Platform-Managed Key: Default encryption; no additional settings.
-Centralized Configuration:
-
-Encryption logic and disk configurations are clearly separated for easy modification.
-Replace Placeholders:
-<RESOURCE_GROUP_NAME>: Your Azure resource group name.
-<VM_NAME>: Your virtual machine name.
-<LOCATION>: Azure region (e.g., EastUS).
-<SUBSCRIPTION_ID>, <KEY_VAULT_NAME>, <KEY_NAME>, <KEY_VERSION>: Key Vault details for customer-managed encryption.
-Example Output:
-For customer-managed encryption:
-
-vbnet
-Copy code
-Encryption applied to OS Disk of VM MyVM.
-Data disk DataDisk-LUN1 added successfully at LUN 1 with encryption.
-Data disk DataDisk-LUN2 added successfully at LUN 2 with encryption.
-
+``
