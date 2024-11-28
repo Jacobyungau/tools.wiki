@@ -174,7 +174,6 @@ Modify the following variables in the script as per your setup:
 ## How to Use
 
 1. Clone or copy the script into a `.ps1` file:
-   ```bash
 # Variables
 $ResourceGroupName = "<RESOURCE_GROUP_NAME>"       # Replace with your Resource Group
 $VMName = "<VM_NAME>"                             # Replace with your VM name
@@ -242,7 +241,5 @@ foreach ($Config in $DiskConfigs) {
     } catch {
         Write-Output "Error adding data disk $Config.DiskName at LUN $Config.LUN: $_"
     }
-}
-
-
-
+}   
+```bash
