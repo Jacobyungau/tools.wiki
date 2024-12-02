@@ -1,3 +1,4 @@
+= Local
 Terraform locals can be used effectively to simplify and standardize code when working with modules. Below are key use cases for leveraging locals in Terraform to enhance modular code:
 
 1. Centralizing Repeated Values
